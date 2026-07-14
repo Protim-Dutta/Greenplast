@@ -7,12 +7,27 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        display: ['"Cabinet Grotesk"', 'Manrope', 'sans-serif'],
+        editorial: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        body: ['Manrope', 'sans-serif'],
+      },
       borderRadius: {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)'
       },
       colors: {
+        gp: {
+          emerald: '#2e8b2e',
+          emeraldDeep: '#1f7a1f',
+          forest: '#14532d',
+          steel: '#1e6bb8',
+          steelDeep: '#175a9e',
+          bone: '#f6f8f5',
+          obsidian: '#051308',
+          ink: '#0f172a',
+        },
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {
