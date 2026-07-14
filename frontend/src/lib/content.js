@@ -10,7 +10,7 @@ export const CONTACT = {
 };
 
 export const LOGO_URL =
-  "https://customer-assets.emergentagent.com/job_9a73b008-00bc-4d89-b717-3168901f3182/artifacts/cub0tiui_Greenplast%20%282%29.png";
+  "https://customer-assets.emergentagent.com/job_india-green-plast/artifacts/uhdnmwx9_Greenplast%20%282%29.png";
 
 export const IMAGES = {
   heroFacade: "https://images.pexels.com/photos/3837147/pexels-photo-3837147.jpeg",

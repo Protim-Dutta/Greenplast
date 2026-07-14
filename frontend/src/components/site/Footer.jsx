@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin } from "lucide-react";
-import { CONTACT, LOGO_URL, NAV, PRODUCTS } from "@/lib/content";
+import { CONTACT, NAV, PRODUCTS } from "@/lib/content";
+import Logo from "@/components/site/Logo";
 
 export default function Footer() {
   return (
@@ -8,8 +9,8 @@ export default function Footer() {
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 md:px-10 py-20">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <div className="inline-flex rounded-2xl bg-white px-4 py-3">
-              <img src={LOGO_URL} alt="GREENPLAST INDIA" className="h-11 w-auto" />
+            <div className="inline-flex rounded-2xl bg-white px-3 py-2">
+              <Logo className="h-11 w-[184px]" />
             </div>
             <p className="mt-6 max-w-sm font-editorial text-2xl italic leading-snug text-white/85">
               {CONTACT.tagline}
