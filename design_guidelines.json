@@ -1,0 +1,150 @@
+{
+  "project_name": "GREENPLAST INDIA",
+  "theme": "Light-primary with high-contrast Dark sections for storytelling",
+  "industry": "Premium Architecture / uPVC Windows & Doors",
+  "emotion_archetype": "ARCHETYPE 1 (Organic & Earthy) mixed with ARCHETYPE 4 (Swiss & High-Contrast)",
+  "typography": {
+    "primary_heading_font": "Cabinet Grotesk",
+    "secondary_editorial_font": "Cormorant Garamond",
+    "body_font": "Manrope",
+    "instructions": "Use Cabinet Grotesk for bold, structural headlines. Use Cormorant Garamond (italicized) for editorial accents, quotes, and the slow marquee to give a premium, award-winning feel. Use Manrope for clean, highly legible body copy and UI elements. Never use generic fonts like Inter or Roboto for headings. Keep headings tightly tracked (tracking-tighter) and uppercase labels widely tracked (tracking-[0.2em])."
+  },
+  "colors": {
+    "primary": {
+      "name": "Greenplast Emerald",
+      "hex": "#2E8B2E",
+      "tailwind": "bg-[#2E8B2E]",
+      "usage": "Primary brand color for key CTAs, highlights, and logos."
+    },
+    "primary_dark": {
+      "name": "Forest Depth",
+      "hex": "#14532D",
+      "tailwind": "bg-green-900",
+      "usage": "Used for dark theme manifesto sections and deep contrasts."
+    },
+    "secondary": {
+      "name": "Steel Blue",
+      "hex": "#1E6BB8",
+      "tailwind": "bg-[#1E6BB8]",
+      "usage": "Secondary accents, gradient transitions (Blue to Green) inspired by the logo's window icon."
+    },
+    "background_light": {
+      "name": "Bone White",
+      "hex": "#F8FAFC",
+      "tailwind": "bg-slate-50",
+      "usage": "Main site background. Do not use pure white for the main background to maintain a premium feel."
+    },
+    "background_dark": {
+      "name": "Obsidian",
+      "hex": "#020617",
+      "tailwind": "bg-slate-950",
+      "usage": "Background for the Manifesto/About chapters to create dramatic visual tension."
+    },
+    "surface": {
+      "name": "Pure White",
+      "hex": "#FFFFFF",
+      "tailwind": "bg-white",
+      "usage": "Used for cards, dropdowns, and elevated surfaces on the light background."
+    },
+    "text_dark": "#0F172A",
+    "text_light": "#F8FAFC",
+    "instructions": "Color combination strictly matches the brand logo (Green and Blue). Use the Forest Depth and Obsidian for high-contrast section changes."
+  },
+  "visual_enhancers": {
+    "gradients": "Subtle Blue (#1E6BB8) to Green (#2E8B2E) gradients used exclusively for active states, subtle underlines, or the hero 3D/parallax window frame moment.",
+    "shadows": "Ambient, layered shadows for product cards. E.g., shadow-[0_20px_50px_rgba(0,0,0,0.05)].",
+    "borders": "1px solid border-slate-200 for structured grids. For form inputs, use a minimalist bottom border (border-b) instead of full outlined boxes.",
+    "glassmorphism": "Use 'Crystal Glass' (backdrop-blur-xl bg-white/70 with 1px border-white/40) for the sticky navigation and any floating UI."
+  },
+  "components": {
+    "buttons": "Pill-shaped (rounded-full) or sharp rectangular with a 1px border. Hover state should feature a smooth background fill transition. Include a micro-interaction (e.g., an arrow translating right on hover).",
+    "cards": "Clipped frames. Product images should have a 'spotlight' hover effect (image scales up 1.05x smoothly, overlay darkens slightly).",
+    "inputs": "Shadcn UI base, heavily customized. No standard boxes. Use clean, flush left, bottom-border-only inputs for the 'Get an Enquiry' form to look editorial and high-end.",
+    "navigation": "Sticky, glassmorphic header. Must include visible links on desktop (Home, About Us, Services, Products, Gallery, Contact) and a prominent 'Get An Enquiry' button. Dropdowns should have solid or highly blurred backgrounds.",
+    "marquee": "Slow editorial marquee using Cormorant Garamond italic. Text: 'GERMAN KÖMMERLING TECHNOLOGY — WEATHERPROOF — SOUNDPROOF'. Very slow drift."
+  },
+  "layouts": {
+    "hero": "Massive kinetic text. 'Brighter the Windows,' on line 1, 'Brighter the Homes.' on line 2. Framer-motion masked line-by-line reveal (y: 100% to 0). A subtle parallax background image of a modern home.",
+    "manifesto_section": "Dark theme (bg-slate-950). Numbered chapters ('01. Why uPVC', '02. Energy Saving'). Huge typography, staggered scroll reveals. Use high-density text contrasted with massive negative space.",
+    "products_grid": "Bento grid protocol (MODE A: Tetris Grid). Asymmetric layout. Some products span 2 columns, some 1. Heavy use of clipped image frames and spotlight hovers.",
+    "spacing": "Generous spacing. Use py-24 or py-32 for section padding. Container padding should be px-6 md:px-12 lg:px-24."
+  },
+  "motion": {
+    "library": "framer-motion, lenis (smooth scrolling)",
+    "rules": "Premium, purposeful motion. Every section must have a scroll-reveal (opacity + slight y translation). The hero must have a signature on-load masked reveal. Implement Lenis for momentum scrolling. Add parallax to large images."
+  },
+  "accessibility": {
+    "contrast": "Ensure all text over images has a gradient overlay (bg-gradient-to-t from-black/60 to-transparent) to pass APCA contrast checks.",
+    "testing": "All interactive elements (buttons, links, form inputs) MUST have data-testid attributes (e.g., data-testid='hero-enquiry-button')."
+  },
+  "image_urls": {
+    "logo": [
+      {
+        "url": "https://customer-assets.emergentagent.com/job_9a73b008-00bc-4d89-b717-3168901f3182/artifacts/cub0tiui_Greenplast%20%282%29.png",
+        "description": "Greenplast India brand logo",
+        "category": "Brand Logo"
+      }
+    ],
+    "hero": [
+      {
+        "url": "https://images.pexels.com/photos/3837147/pexels-photo-3837147.jpeg",
+        "description": "Modern home facade with tall windows in Oudorp, Netherlands.",
+        "category": "Hero Background / Parallax"
+      }
+    ],
+    "products": [
+      {
+        "url": "https://images.unsplash.com/photo-1778731525488-9f5789824278",
+        "description": "Modern room with large glass sliding doors overlooking trees",
+        "category": "uPVC Sliding Doors"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1469981283837-561b3779462f",
+        "description": "Building with lots of casement/fixed windows",
+        "category": "uPVC Casement Windows"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1745800058749-9576ce6f3ef0",
+        "description": "Open window framing lush green foliage",
+        "category": "Ventilators / Nature View"
+      }
+    ],
+    "manifesto": [
+      {
+        "url": "https://images.pexels.com/photos/12903840/pexels-photo-12903840.jpeg",
+        "description": "Front view of a yellow brick building with evenly spaced windows",
+        "category": "About Us / Architecture"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1660361338485-c926a27d4eb8",
+        "description": "Minimalist white building with sleek door",
+        "category": "uPVC Doors / Services"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install framer-motion, @studio-freight/react-lenis, lucide-react, and clsx/tailwind-merge.",
+    "Implement Lenis smooth scrolling at the root App level.",
+    "Create the Hero section with a strict masked text reveal: text lines wrapped in overflow-hidden divs, and the text translating from y: 100% to 0 over 1 second.",
+    "Use the exact logo URL provided in the navigation and footer.",
+    "Follow the Tetris Bento grid for the Products showcase—avoid boring symmetric 3-column layouts. Use col-span-8 for featured items and col-span-4 for smaller items.",
+    "The Manifesto section must be dark (bg-slate-950) with white text, featuring massive numbered typography ('01', '02') and high-contrast layouts.",
+    "Add an infinite, slow marquee using react-fast-marquee or framer-motion with Cormorant Garamond font.",
+    "Ensure the 'Get an Enquiry' form uses a minimalist editorial design (bottom borders only, no chunky boxes).",
+    "Add 'data-testid' to all buttons, links, and inputs."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: transition: all. Always add transitions for specific interactive elements.",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER use AI assistant Emoji characters for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN. Use image URLs provided."
+  ]
+}
