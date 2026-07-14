@@ -1,16 +1,17 @@
 import { LOGO_URL } from "@/lib/content";
 
-// The source logo is a tall portrait canvas with large whitespace margins.
-// object-cover on a wide, short window crops to the centered wordmark band.
-export default function Logo({ className = "h-12 w-[184px]", chip = false }) {
+// Logo is pre-trimmed (no whitespace) and served locally from /public.
+// It keeps a white background, so we always render it on a white chip
+// to stay legible on both dark and light navbars.
+export default function Logo({ className = "h-11", chip = true }) {
   return (
     <span
-      className={`relative block overflow-hidden ${chip ? "rounded-xl bg-white px-1" : ""} ${className}`}
+      className={`inline-flex items-center ${chip ? "rounded-lg bg-white px-2.5 py-1.5 shadow-sm" : ""}`}
     >
       <img
         src={LOGO_URL}
         alt="GREENPLAST INDIA"
-        className="h-full w-full object-cover object-center"
+        className={`${className} w-auto object-contain`}
       />
     </span>
   );

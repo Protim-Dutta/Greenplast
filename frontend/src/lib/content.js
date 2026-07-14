@@ -9,8 +9,7 @@ export const CONTACT = {
   descriptor: "Manufacturer of uPVC Windows & Doors",
 };
 
-export const LOGO_URL =
-  "https://customer-assets.emergentagent.com/job_india-green-plast/artifacts/uhdnmwx9_Greenplast%20%282%29.png";
+export const LOGO_URL = `${process.env.PUBLIC_URL || ""}/greenplast-logo.png`;
 
 export const IMAGES = {
   heroFacade: "https://images.pexels.com/photos/3837147/pexels-photo-3837147.jpeg",

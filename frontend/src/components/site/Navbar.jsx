@@ -28,7 +28,7 @@ export default function Navbar() {
     >
       <div className="mx-auto max-w-[1400px] px-5 md:px-10 flex items-center justify-between h-[76px]">
         <Link to="/" data-testid="nav-logo" className="flex items-center gap-3 shrink-0">
-          <Logo className="h-10 w-[160px] md:h-12 md:w-[190px]" />
+          <Logo className="h-8 md:h-10" />
         </Link>
 
         {/* Desktop nav */}
@@ -95,7 +95,7 @@ export default function Navbar() {
             </SheetTrigger>
             <SheetContent side="right" className="w-[85%] max-w-sm overflow-y-auto p-0">
               <div className="flex items-center justify-between px-6 py-5 border-b border-gp-emerald/10">
-                <Logo className="h-9 w-[150px]" />
+                <Logo className="h-7" />
                 <button data-testid="mobile-menu-close" onClick={() => setOpen(false)} aria-label="Close">
                   <X className="h-5 w-5" />
                 </button>

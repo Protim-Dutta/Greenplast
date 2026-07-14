@@ -9,9 +9,7 @@ export default function Footer() {
       <div className="relative z-10 mx-auto max-w-[1400px] px-5 md:px-10 py-20">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <div className="inline-flex rounded-2xl bg-white px-3 py-2">
-              <Logo className="h-11 w-[184px]" />
-            </div>
+            <Logo className="h-10" />
             <p className="mt-6 max-w-sm font-editorial text-2xl italic leading-snug text-white/85">
               {CONTACT.tagline}
             </p>
