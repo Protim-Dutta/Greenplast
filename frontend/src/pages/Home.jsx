@@ -109,8 +109,8 @@ function Welcome() {
           <Reveal delay={2}>
             <div className="grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-gp-emerald/15 bg-gp-emerald/10">
               {STATS.map((s) => (
-                <div key={s.label} className="bg-white p-8">
-                  <div className="font-display text-4xl md:text-5xl text-gradient-gp">{s.value}</div>
+                <div key={s.label} className="bg-white p-6 sm:p-8">
+                  <div className="font-display text-3xl sm:text-4xl lg:text-5xl leading-none tracking-tight text-gradient-gp">{s.value}</div>
                   <div className="mt-2 text-sm text-gp-ink/50">{s.label}</div>
                 </div>
               ))}

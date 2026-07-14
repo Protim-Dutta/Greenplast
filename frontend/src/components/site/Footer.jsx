@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, Instagram } from "lucide-react";
 import { CONTACT, NAV, PRODUCTS } from "@/lib/content";
 import Logo from "@/components/site/Logo";
 
@@ -17,13 +17,18 @@ export default function Footer() {
               {CONTACT.descriptor} — engineered with German KÖMMERLING technology for the Indian home.
             </p>
             <div className="mt-6 flex gap-3">
-              {[Facebook, Instagram, Linkedin].map((Icon, i) => (
+              {[
+                { Icon: Facebook, href: CONTACT.facebook, label: "Facebook" },
+                { Icon: Instagram, href: CONTACT.instagram, label: "Instagram" },
+              ].map(({ Icon, href, label }) => (
                 <a
-                  key={i}
-                  href="#"
-                  data-testid={`footer-social-${i}`}
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid={`footer-social-${label.toLowerCase()}`}
                   className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/70 hover:border-gp-emerald hover:text-gp-emerald transition-colors duration-300"
-                  aria-label="social link"
+                  aria-label={label}
                 >
                   <Icon className="h-4 w-4" />
                 </a>

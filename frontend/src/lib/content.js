@@ -4,6 +4,8 @@ export const CONTACT = {
   email: "sales@indiagreenplast.com",
   emailHref: "mailto:sales@indiagreenplast.com",
   whatsapp: "https://wa.me/919695544445",
+  instagram: "https://www.instagram.com/_greenplast",
+  facebook: "https://www.facebook.com/GreenGreenPlast",
   addressLines: ["GREENPLAST INDIA", "C/o JB Oil Industries", "Hardoi Road, Sitapur — 261001", "Uttar Pradesh, India"],
   tagline: "Brighter the Windows, Brighter the Homes",
   descriptor: "Manufacturer of uPVC Windows & Doors",
