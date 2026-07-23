@@ -90,7 +90,7 @@ export default function Footer() {
           <p className="text-xs text-white/40">
             © {new Date().getFullYear()} GREENPLAST INDIA · A JB Group venture. All rights reserved.
           </p>
-          <p className="text-xs text-white/40">Made in India · Powered by KÖMMERLING</p>
+          <p className="text-xs text-white/40">Made in India</p>
         </div>
       </div>
     </footer>
