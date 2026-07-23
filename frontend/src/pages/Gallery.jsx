@@ -1,30 +1,28 @@
-import { motion } from "framer-motion";
+import { useEffect } from "react";
 import { Instagram, ArrowUpRight } from "lucide-react";
 import PageHero from "@/components/site/PageHero";
-import { fadeUp, staggerParent } from "@/lib/motion";
-import { GALLERY, IMAGES, CONTACT } from "@/lib/content";
+import { IMAGES, CONTACT } from "@/lib/content";
 
 const HANDLE = "@_greenplast_";
-
-const SPANS = [
-  "md:col-span-7 md:row-span-2",
-  "md:col-span-5",
-  "md:col-span-5",
-  "md:col-span-4",
-  "md:col-span-4",
-  "md:col-span-4",
-  "md:col-span-6",
-  "md:col-span-6",
-  "md:col-span-12",
-];
+const WIDGET_SRC = "https://lightwidget.com/widgets/96e13ab7ecc55c7ab35297658e4efab7.html";
 
 export default function Gallery() {
+  useEffect(() => {
+    // Load LightWidget script once for iframe auto-resize
+    const existing = document.querySelector('script[src*="lightwidget.com/widgets/lightwidget.js"]');
+    if (existing) return;
+    const s = document.createElement("script");
+    s.src = "https://cdn.lightwidget.com/widgets/lightwidget.js";
+    s.async = true;
+    document.body.appendChild(s);
+  }, []);
+
   return (
     <>
       <PageHero
         eyebrow="Gallery"
         title="Follow us on Instagram"
-        subtitle="See our latest windows, doors and installations as they happen — straight from our Instagram feed. Tap any tile to view the posts."
+        subtitle="Our latest windows, doors and installations — pulled live from our Instagram feed. Tap any post to view it on Instagram."
         image={IMAGES.livingLight}
       />
 
@@ -55,45 +53,19 @@ export default function Gallery() {
         </div>
       </section>
 
-      {/* Instagram-linked tiles */}
+      {/* Live LightWidget Instagram feed */}
       <section className="py-14 md:py-20 bg-gp-bone">
         <div className="mx-auto max-w-[1400px] px-5 md:px-10">
-          <motion.div
-            variants={staggerParent}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, margin: "-60px" }}
-            className="grid gap-5 md:grid-cols-12 auto-rows-[220px] md:auto-rows-[240px]"
-          >
-            {GALLERY.map((g, i) => (
-              <motion.a
-                key={i}
-                href={CONTACT.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                variants={fadeUp}
-                data-testid={`gallery-item-${i}`}
-                className={`group relative block overflow-hidden rounded-3xl ${SPANS[i % SPANS.length]}`}
-              >
-                <img
-                  src={g.src}
-                  alt={g.title}
-                  className="h-full w-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-gp-obsidian/80 via-gp-obsidian/10 to-transparent opacity-70 group-hover:opacity-100 transition-opacity duration-500" />
-                <span className="absolute top-4 right-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/15 backdrop-blur-sm text-white opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
-                  <Instagram className="h-5 w-5" />
-                </span>
-                <figcaption className="absolute bottom-0 left-0 p-6">
-                  <span className="text-xs uppercase tracking-label text-gp-emerald">{g.cat}</span>
-                  <p className="font-display text-2xl text-white">{g.title}</p>
-                  <span className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-white/80 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                    View on Instagram <ArrowUpRight className="h-3.5 w-3.5" />
-                  </span>
-                </figcaption>
-              </motion.a>
-            ))}
-          </motion.div>
+          <div className="rounded-3xl bg-white border border-gp-emerald/15 p-3 md:p-5">
+            <iframe
+              title="GREENPLAST Instagram feed"
+              data-testid="instagram-feed"
+              src={WIDGET_SRC}
+              scrolling="no"
+              className="lightwidget-widget"
+              style={{ width: "100%", border: 0, overflow: "hidden", minHeight: "540px" }}
+            />
+          </div>
 
           <div className="mt-12 text-center">
             <a
