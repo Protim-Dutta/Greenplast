@@ -8,6 +8,7 @@ import About from "@/pages/About";
 import Services from "@/pages/Services";
 import Products from "@/pages/Products";
 import Gallery from "@/pages/Gallery";
+import Certificates from "@/pages/Certificates";
 import Clientele from "@/pages/Clientele";
 import Contact from "@/pages/Contact";
 
@@ -23,6 +24,7 @@ function App() {
               <Route path="/services" element={<Services />} />
               <Route path="/products" element={<Products />} />
               <Route path="/gallery" element={<Gallery />} />
+              <Route path="/certificates" element={<Certificates />} />
               <Route path="/clientele" element={<Clientele />} />
               <Route path="/contact" element={<Contact />} />
             </Routes>

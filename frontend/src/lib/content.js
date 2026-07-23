@@ -170,7 +170,7 @@ export const NAV = [
       { label: "Mission & Vision", to: "/about#mission-vision" },
       { label: "uPVC & its Benefits", to: "/about#upvc-benefits" },
       { label: "Why Greenplast Windows?", to: "/about#why-greenplast" },
-      { label: "Certifications", to: "/about#certifications" },
+      { label: "Certifications", to: "/certificates" },
     ],
   },
   { label: "Services", to: "/services" },
@@ -185,8 +185,52 @@ export const NAV = [
     ],
   },
   { label: "Gallery", to: "/gallery" },
+  { label: "Certificates", to: "/certificates" },
   { label: "Clientele", to: "/clientele" },
   { label: "Contact", to: "/contact" },
+];
+
+export const CERTIFICATES = [
+  {
+    title: "KÖMMERLING — Most Loved Brand of the Year 2018",
+    issuer: "WCRC / KÖMMERLING",
+    desc: "Recognition awarded to our German profile partner KÖMMERLING as the Most Loved Brand of the Year.",
+    year: "2018",
+    icon: "award",
+    url: "https://customer-assets-agu9un31.emergentagent.net/job_india-green-plast/artifacts/1zpxsc6x_KOEMMERLING-Most-Loved-Brand-of-the-Year-2018_copy.pdf",
+  },
+  {
+    title: "BSI ISO 9001:2015",
+    issuer: "BSI",
+    desc: "Certified Quality Management System conforming to the international ISO 9001:2015 standard.",
+    year: "ISO 9001:2015",
+    icon: "shield",
+    url: "https://customer-assets-agu9un31.emergentagent.net/job_india-green-plast/artifacts/id6oolek_BSI_ISO_9001_2015_copy.pdf",
+  },
+  {
+    title: "BIS Certificate",
+    issuer: "Bureau of Indian Standards",
+    desc: "Bureau of Indian Standards certification for compliance with applicable Indian standards.",
+    year: "BIS",
+    icon: "badge",
+    url: "https://customer-assets-agu9un31.emergentagent.net/job_india-green-plast/artifacts/ji2eogs1_BIS_Certificate_copy.pdf",
+  },
+  {
+    title: "BIS Test Reports (Compiled)",
+    issuer: "Bureau of Indian Standards",
+    desc: "Compiled laboratory test reports verifying product performance against BIS requirements.",
+    year: "Test Reports",
+    icon: "file",
+    url: "https://customer-assets-agu9un31.emergentagent.net/job_india-green-plast/artifacts/cylfwfr6_BIS_Test_Reports_Compiled_copy.pdf",
+  },
+  {
+    title: "ATMY RoHS Report",
+    issuer: "ATMY",
+    desc: "Restriction of Hazardous Substances (RoHS) compliance report confirming lead-free, safe materials.",
+    year: "RoHS",
+    icon: "leaf",
+    url: "https://customer-assets-agu9un31.emergentagent.net/job_india-green-plast/artifacts/0pdys1eh_ATMY_RoHS_Report_copy.pdf",
+  },
 ];
 
 export const GALLERY = [
