@@ -1,22 +1,10 @@
-import { useEffect } from "react";
 import { Instagram, ArrowUpRight } from "lucide-react";
 import PageHero from "@/components/site/PageHero";
 import { IMAGES, CONTACT } from "@/lib/content";
 
 const HANDLE = "@_greenplast_";
-const WIDGET_SRC = "https://lightwidget.com/widgets/96e13ab7ecc55c7ab35297658e4efab7.html";
 
 export default function Gallery() {
-  useEffect(() => {
-    // Load LightWidget script once for iframe auto-resize
-    const existing = document.querySelector('script[src*="lightwidget.com/widgets/lightwidget.js"]');
-    if (existing) return;
-    const s = document.createElement("script");
-    s.src = "https://cdn.lightwidget.com/widgets/lightwidget.js";
-    s.async = true;
-    document.body.appendChild(s);
-  }, []);
-
   return (
     <>
       <PageHero
@@ -53,17 +41,18 @@ export default function Gallery() {
         </div>
       </section>
 
-      {/* Live LightWidget Instagram feed */}
+      {/* Live SnapWidget Instagram feed */}
       <section className="py-14 md:py-20 bg-gp-bone">
         <div className="mx-auto max-w-[1400px] px-5 md:px-10">
-          <div className="rounded-3xl bg-white border border-gp-emerald/15 p-3 md:p-5">
+          <div className="flex justify-center rounded-3xl bg-white border border-gp-emerald/15 p-4 md:p-8">
             <iframe
-              title="GREENPLAST Instagram feed"
+              title="Posts from Instagram"
               data-testid="instagram-feed"
-              src={WIDGET_SRC}
+              src="https://snapwidget.com/embed/1127583"
+              className="snapwidget-widget"
+              frameBorder="0"
               scrolling="no"
-              className="lightwidget-widget"
-              style={{ width: "100%", border: 0, overflow: "hidden", minHeight: "540px" }}
+              style={{ border: "none", overflow: "hidden", width: "100%", maxWidth: "740px", height: "555px" }}
             />
           </div>
 
