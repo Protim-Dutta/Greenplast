@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, ArrowDown } from "lucide-react";
 import { maskLine, fadeUp, staggerParent } from "@/lib/motion";
-import { IMAGES, MANIFESTO, STATS, PRODUCTS, BENEFITS, ABOUT, CONTACT } from "@/lib/content";
+import { IMAGES, MANIFESTO, STATS, PRODUCTS, BENEFITS, ABOUT, CONTACT, CLIENTS } from "@/lib/content";
 import Marquee from "@/components/site/Marquee";
 import Reveal from "@/components/site/Reveal";
 import EnquiryForm from "@/components/site/EnquiryForm";
@@ -283,12 +283,44 @@ function EnquiryCTA() {
   );
 }
 
+function ClientStrip() {
+  const row = [...CLIENTS, ...CLIENTS];
+  return (
+    <section className="bg-gp-bone py-16 md:py-20 border-t border-gp-emerald/10">
+      <div className="mx-auto max-w-[1400px] px-5 md:px-10">
+        <Reveal>
+          <p className="text-center text-xs uppercase tracking-label text-gp-emerald mb-10">
+            Trusted by leading brands &amp; institutions
+          </p>
+        </Reveal>
+      </div>
+      <div className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+        <div className="flex w-max animate-marquee">
+          {row.map((c, i) => (
+            <div
+              key={i}
+              data-testid={`home-client-${i}`}
+              className="mx-3 flex items-center gap-3 rounded-2xl border border-gp-emerald/15 bg-white px-6 py-4 shadow-sm"
+            >
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gradient-to-tr from-gp-steel to-gp-emerald text-white text-xs font-display">
+                {c.name.replace(/[^A-Za-z]/g, "").slice(0, 2).toUpperCase()}
+              </span>
+              <span className="whitespace-nowrap font-display text-lg text-gp-ink">{c.name}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function Home() {
   return (
     <>
       <Hero />
       <Marquee />
       <Welcome />
+      <ClientStrip />
       <Manifesto />
       <Products />
       <Benefits />

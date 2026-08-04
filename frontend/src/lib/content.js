@@ -150,15 +150,32 @@ export const ABOUT = {
 
 export const CLIENTELE = {
   intro:
-    "From individual homeowners to builders, architects and institutions, GREENPLAST windows and doors are trusted across residential, commercial and hospitality projects.",
-  segments: [
-    { title: "Residential", desc: "Villas, apartments and independent homes seeking quiet, bright interiors." },
-    { title: "Builders & Developers", desc: "Housing projects standardised on durable, low-maintenance fenestration." },
-    { title: "Architects & Interior Designers", desc: "Partners who specify GREENPLAST for slim sightlines and design freedom." },
-    { title: "Commercial & Hospitality", desc: "Offices, hotels and institutions demanding acoustic and thermal performance." },
-  ],
-  logos: ["JB Group", "KÖMMERLING", "Green Constructions", "Sitapur Housing", "Lucknow Realty", "Awadh Builders"],
+    "From homeowners to builders, institutions and marquee brands, GREENPLAST windows and doors are trusted across residential, commercial, government and hospitality projects.",
 };
+
+export const CLIENTS = [
+  { name: "SHRI Group", note: "Real estate & infrastructure developer — 'Prosperity for All'." },
+  { name: "Ekaanta", note: "Luxury wellness retreat on the banks of the Ganges." },
+  { name: "Alstom", note: "Global leader in rail transport & mobility solutions." },
+  { name: "IIT Kanpur", note: "Premier engineering & technology institute of national importance." },
+  { name: "Indian Railways", note: "The national railway network of India." },
+  { name: "Kumaon Mandal Vikas Nigam", note: "Uttarakhand government tourism & development corporation, Nainital." },
+  { name: "Power Grid Corporation of India", note: "India's central electricity transmission utility." },
+  { name: "U.P. Co-operative Bank", note: "Apex cooperative banking institution of Uttar Pradesh." },
+  { name: "Shalimar", note: "Renowned real estate & township developer." },
+  { name: "Ratan Housing Development Ltd.", note: "ISO-certified housing & real estate developer." },
+  { name: "Sahu Group", note: "Diversified enterprise across construction & trade." },
+  { name: "Ritu Housing", note: "Residential real estate & housing projects." },
+  { name: "Flipkart", note: "One of India's largest e-commerce companies." },
+  { name: "M.I. Group", note: "Real estate & infrastructure development group." },
+  { name: "ITC Hotels Group", note: "Luxury hospitality chain by ITC Limited." },
+  { name: "Fortune Hotels", note: "Full-service hotels, member of ITC's hotel group." },
+  { name: "Sankara Eye Foundation", note: "Non-profit network of super-speciality eye hospitals." },
+  { name: "GE T&D India Limited", note: "Power transmission & distribution solutions." },
+  { name: "NABARD", note: "National Bank for Agriculture & Rural Development." },
+  { name: "CSIR India", note: "Council of Scientific & Industrial Research." },
+  { name: "U.P. State Road Transport Corp.", note: "State public bus transport corporation of Uttar Pradesh." },
+];
 
 export const NAV = [
   { label: "Home", to: "/" },
