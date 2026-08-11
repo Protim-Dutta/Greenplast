@@ -300,11 +300,8 @@ function ClientStrip() {
             <div
               key={i}
               data-testid={`home-client-${i}`}
-              className="mx-3 flex items-center gap-3 rounded-2xl border border-gp-emerald/15 bg-white px-6 py-4 shadow-sm"
+              className="mx-3 flex items-center rounded-2xl border border-gp-emerald/15 bg-white px-6 py-4 shadow-sm"
             >
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gradient-to-tr from-gp-steel to-gp-emerald text-white text-xs font-display">
-                {c.name.replace(/[^A-Za-z]/g, "").slice(0, 2).toUpperCase()}
-              </span>
               <span className="whitespace-nowrap font-display text-lg text-gp-ink">{c.name}</span>
             </div>
           ))}

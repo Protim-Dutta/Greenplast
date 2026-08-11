@@ -35,15 +35,22 @@ export default function Clientele() {
                 key={c.name}
                 variants={fadeUp}
                 data-testid={`client-card-${i}`}
-                className="group flex gap-5 rounded-3xl border border-gp-emerald/15 bg-white p-6 md:p-7 transition-colors duration-300 hover:border-gp-emerald"
+                className="group flex flex-col rounded-3xl border border-gp-emerald/15 bg-white p-6 md:p-7 transition-all duration-300 hover:border-gp-emerald hover:shadow-lg"
               >
-                <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-tr from-gp-steel to-gp-emerald text-white font-display text-lg">
-                  {monogram(c.name)}
-                </span>
-                <div>
-                  <h3 className="font-display text-xl text-gp-ink leading-tight">{c.name}</h3>
-                  <p className="mt-1.5 text-sm text-gp-ink/55 leading-relaxed">{c.note}</p>
+                <div className="flex h-24 items-center justify-center rounded-2xl bg-gp-bone/60 px-4">
+                  {c.logo ? (
+                    <img
+                      src={c.logo}
+                      alt={c.name}
+                      loading="lazy"
+                      className="max-h-16 max-w-[80%] w-auto object-contain"
+                    />
+                  ) : (
+                    <span className="font-display text-3xl text-gradient-gp tracking-tight">{c.name}</span>
+                  )}
                 </div>
+                <h3 className="mt-5 font-display text-xl text-gp-ink leading-tight">{c.name}</h3>
+                <p className="mt-1.5 text-sm text-gp-ink/55 leading-relaxed">{c.note}</p>
               </motion.div>
             ))}
           </motion.div>
