@@ -157,7 +157,7 @@ export const CLIENTS = [
   { name: "SHRI Group", note: "Real estate & infrastructure developer — 'Prosperity for All'.", logo: "/clients/logo-00.png" },
   { name: "Ekaanta", note: "Luxury wellness retreat on the banks of the Ganges.", logo: "/clients/logo-01.png" },
   { name: "Alstom", note: "Global leader in rail transport & mobility solutions.", logo: "/clients/logo-02.png" },
-  { name: "IIT Kanpur", note: "Premier engineering & technology institute of national importance.", logo: null },
+  { name: "IIT Kanpur", note: "Premier engineering & technology institute of national importance.", logo: "/clients/logo-03.png" },
   { name: "Indian Railways", note: "The national railway network of India.", logo: "/clients/logo-04.png" },
   { name: "Kumaon Mandal Vikas Nigam", note: "Uttarakhand government tourism & development corporation, Nainital.", logo: "/clients/logo-05.png" },
   { name: "Power Grid Corporation of India", note: "India's central electricity transmission utility.", logo: "/clients/logo-06.png" },
