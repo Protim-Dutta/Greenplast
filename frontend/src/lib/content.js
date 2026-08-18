@@ -1,9 +1,9 @@
 export const CONTACT = {
-  phone: "+91-9695544445",
-  phoneHref: "tel:+919695544445",
+  phone: "+91-7007242906",
+  phoneHref: "tel:+917007242906",
   email: "sales@indiagreenplast.com",
   emailHref: "mailto:sales@indiagreenplast.com",
-  whatsapp: "https://wa.me/919695544445",
+  whatsapp: "https://wa.me/917007242906",
   instagram: "https://www.instagram.com/_greenplast_",
   facebook: "https://www.facebook.com/GreenGreenPlast",
   addressLines: ["GREENPLAST INDIA", "C/o JB Oil Industries", "Hardoi Road, Sitapur — 261001", "Uttar Pradesh, India"],
@@ -112,8 +112,8 @@ export const PRODUCTS = [
     span: "lg:col-span-8",
     variants: [
       { name: "Classic White", desc: "The timeless, high-gloss finish that stays bright for years." },
-      { name: "Woodgrain Laminates", desc: "Golden Oak, Mahogany and Walnut textures with the warmth of wood." },
-      { name: "Designer Shades", desc: "Anthracite grey, black and custom foils for contemporary facades." },
+      { name: "Woodgrain Laminates", desc: "Dark Oak, Mahogany and Walnut textures with the warmth of wood." },
+      { name: "Designer Shades", desc: "Smooth Black and custom foils for contemporary facades." },
       { name: "Dual Colour", desc: "Different finishes inside and out to match interior and exterior schemes." },
     ],
   },
